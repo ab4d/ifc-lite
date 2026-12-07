@@ -28,7 +28,6 @@ pub struct GeometryProcessor;
 /// `properties_json_ptr` points to a JSON object string, e.g.
 /// `{"FireRating":"REI 90","IsExternal":"true"}\0`, or `{}\0` when
 /// the mesh has no properties.
-
 #[repr(C)]
 pub struct NativeMesh {
     pub express_id: u32,
